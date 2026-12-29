@@ -7,7 +7,9 @@
   무료 · 윈도우 10/11 (64비트) · 1~6명 · 빈자리는 봇이 채웁니다
 </p>
 
-<h3 align="center"><a href="https://github.com/whalstndla/last-bell/releases/download/game/LastBellSetup.exe">⬇ 게임 내려받기</a></h3>
+<p align="center">
+  <a href="https://github.com/whalstndla/last-bell/releases/download/game/LastBellSetup.exe"><img src="images/download.png" width="320" alt="게임 내려받기"></a>
+</p>
 
 <p align="center">
   <a href="#설치">설치</a> ·
@@ -43,7 +45,7 @@
 
 ## 설치
 
-1. **[LastBellSetup.exe](https://github.com/whalstndla/last-bell/releases/download/game/LastBellSetup.exe)** 를 내려받아 실행합니다.
+1. [LastBellSetup.exe](https://github.com/whalstndla/last-bell/releases/download/game/LastBellSetup.exe)를 내려받아 실행합니다.
 2. "Windows의 PC 보호" 창이 뜨면 **추가 정보 → 실행**을 누릅니다. 개인이 만든 프로그램이라 서명이 없어서 나오는 안내입니다.
 3. 폴더를 고르고 **설치**를 누릅니다. 약 1.1GB를 내려받고, 빈 공간이 약 1.4GB 필요합니다.
 
@@ -243,8 +245,8 @@
 
 <details>
 <summary><b>수호자 하람</b> · 탱커 · 동료 앞에 서서 보스 공격을 대신 맞습니다.</summary>
-<br>
-<img src="images/hero_guardian.png" width="200" align="right" alt="수호자 하람">
+
+<p align="center"><img src="images/hero_guardian.png" width="240" alt="수호자 하람"></p>
 
 체력 **1200** · 회피 대기시간 **8.5초**
 
@@ -263,8 +265,8 @@
 
 <details>
 <summary><b>전사 도윤</b> · 근접 공격 · 보스에게 붙어 큰 피해를 줍니다.</summary>
-<br>
-<img src="images/hero_warrior.png" width="200" align="right" alt="전사 도윤">
+
+<p align="center"><img src="images/hero_warrior.png" width="240" alt="전사 도윤"></p>
 
 체력 **800** · 회피 대기시간 **7초**
 
@@ -283,8 +285,8 @@
 
 <details>
 <summary><b>도적 무영</b> · 근접 공격 · 등 뒤로 파고들어 급소를 찌릅니다.</summary>
-<br>
-<img src="images/hero_rogue.png" width="200" align="right" alt="도적 무영">
+
+<p align="center"><img src="images/hero_rogue.png" width="240" alt="도적 무영"></p>
 
 체력 **640** · 회피 대기시간 **4초**
 
@@ -303,8 +305,8 @@
 
 <details>
 <summary><b>궁수 가온</b> · 원거리 공격 · 먼 곳에서 화살을 쏩니다. 거리를 벌릴수록 강합니다.</summary>
-<br>
-<img src="images/hero_archer.png" width="200" align="right" alt="궁수 가온">
+
+<p align="center"><img src="images/hero_archer.png" width="240" alt="궁수 가온"></p>
 
 체력 **580** · 회피 대기시간 **5초**
 
@@ -323,8 +325,8 @@
 
 <details>
 <summary><b>마법사 이설</b> · 원거리 공격 · 넓은 곳을 태우고 얼립니다. 몸은 약합니다.</summary>
-<br>
-<img src="images/hero_mage.png" width="200" align="right" alt="마법사 이설">
+
+<p align="center"><img src="images/hero_mage.png" width="240" alt="마법사 이설"></p>
 
 체력 **500** · 회피 대기시간 **6.5초**
 
@@ -343,8 +345,8 @@
 
 <details>
 <summary><b>사제 세라</b> · 치유 · 동료를 치유하고 쓰러진 동료를 일으킵니다.</summary>
-<br>
-<img src="images/hero_priest.png" width="200" align="right" alt="사제 세라">
+
+<p align="center"><img src="images/hero_priest.png" width="240" alt="사제 세라"></p>
 
 체력 **500** · 회피 대기시간 **7초**
 
@@ -363,8 +365,8 @@
 
 <details>
 <summary><b>음유시인 노을</b> · 치유 · 지원 · 노래로 동료를 치유하고 북돋웁니다.</summary>
-<br>
-<img src="images/hero_bard.png" width="200" align="right" alt="음유시인 노을">
+
+<p align="center"><img src="images/hero_bard.png" width="240" alt="음유시인 노을"></p>
 
 체력 **580** · 회피 대기시간 **6초**
 
@@ -425,4 +427,4 @@
 - 지금까지 확인한 컴퓨터는 GeForce RTX 3070 Ti 한 대입니다. 최소 사양은 아직 재지 못했습니다.
 - 이 저장소에는 게임 파일만 있고 소스 코드는 없습니다. 쓰인 오픈소스와 글꼴의 라이선스는 설치 폴더의 `NOTICE.txt`에 있습니다.
 
-<p align="center"><br><a href="https://github.com/whalstndla/last-bell/releases/download/game/LastBellSetup.exe"><b>⬇ 게임 내려받기</b></a><br><sub>종이 울리기 전에, 여섯 명을 모으세요.</sub></p>
+<p align="center"><br><a href="https://github.com/whalstndla/last-bell/releases/download/game/LastBellSetup.exe"><img src="images/download.png" width="320" alt="게임 내려받기"></a><br><sub>종이 울리기 전에, 여섯 명을 모으세요.</sub></p>
